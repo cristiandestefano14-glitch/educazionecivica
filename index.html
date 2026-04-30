@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Educazione Civica - Obiettivo 16</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<div class="quick-actions">
+
+
+  <button onclick="toggleGalaxy()">🌌 Galassia</button>
+
+  <button onclick="resetUI()">🔄 Reset</button>
+
+</div>
+<body class="home">
+<canvas id="galaxy"></canvas>
+
+<div class="game-widget" onclick="openGame()">
+  🎮 Gioco
+</div>
+
+<div id="gameModal" class="game-modal">
+
+
+ <div class="game-box">
+
+
+
+    <!-- X CHIUSURA -->
+    <div class="close-x" onclick="closeGame()">✕</div>
+
+    <h2>🧠Quiz Educativo</h2>
+<div id="progressBar"></div>
+<div class="progress-container">  
+</div>
+    <p id="question">Domanda</p>
+
+    <input id="answer" type="text" placeholder="Scrivi la risposta...">
+
+    <button class="btn-answer" onclick="checkAnswer()">Rispondi</button>
+
+    <p id="score">🏆 Punteggio: 0</p>
+
+  </div>
+</div>
+</div>
+<div class="sidebar" id="sidebar">
+
+  <div class="sidebar-header">
+    <h3>Educazione Civica</h3>
+    <span onclick="toggleMenu()">✕</span>
+  </div>
+
+  <div class="sidebar-content">
+    <a href="index.html">Home</a>
+
+    <p>Umanistiche</p>
+    <a href="italiano.html">Italiano</a>
+    <a href="storia.html">Storia</a>
+    <a href="filosofia.html">Filosofia</a>
+    <a href="arte.html">Arte</a>
+
+    <p>Scientifiche</p>
+    <a href="matematica.html">Matematica e Fisica</a>
+    <a href="scienze.html">Scienze</a>
+
+    <p>Altre</p>
+    <a href="inglese.html">Inglese</a>
+    <a href="motorie.html">Scienze Motorie</a>
+    <a href="religione.html">Religione</a>
+  </div>
+
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<canvas id="galaxy"></canvas>
+
+<header class="topbar">
+  <h1>Educazione Civica</h1>
+  <h2 id="typing"></h2>
+</header>
+
+<div class="search-wrapper">
+  <input id="searchBar" type="text" placeholder="Cerca materie...">
+</div>
+
+<section class="grid-section">
+
+  <div class="section-title">Materie Umanistiche</div>
+
+  <div class="grid">
+    <div class="card" onclick="go('italiano.html')">Italiano</div>
+    <div class="card" onclick="go('storia.html')">Storia</div>
+    <div class="card" onclick="go('filosofia.html')">Filosofia</div>
+    <div class="card" onclick="go('arte.html')">Arte</div>
+  </div>
+
+  <div class="section-title">Scientifiche</div>
+
+  <div class="grid">
+    <div class="card" onclick="go('matematica.html')">Matematica</div>
+    <div class="card" onclick="go('scienze.html')">Scienze</div>
+  </div>
+
+  <div class="section-title">Altre</div>
+
+  <div class="grid">
+    <div class="card" onclick="go('inglese.html')">Inglese</div>
+    <div class="card" onclick="go('motorie.html')">Scienze Motorie</div>
+    <div class="card" onclick="go('religione.html')">Religione</div>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

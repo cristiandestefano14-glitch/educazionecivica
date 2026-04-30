@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Italiano</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<body class="comic-page">
+<div class="sidebar" id="sidebar">
+
+  <div class="sidebar-header">
+    <h3>Educazione Civica</h3>
+    <span onclick="toggleMenu()">✕</span>
+  </div>
+
+  <div class="sidebar-content">
+    <a href="index.html">Home</a>
+
+    <p>Umanistiche</p>
+    <a href="italiano.html">Italiano</a>
+    <a href="storia.html">Storia</a>
+    <a href="filosofia.html">Filosofia</a>
+    <a href="arte.html">Arte</a>
+
+    <p>Scientifiche</p>
+    <a href="matematica.html">Matematica e Fisica</a>
+    <a href="scienze.html">Scienze</a>
+
+    <p>Altre</p>
+    <a href="inglese.html">Inglese</a>
+    <a href="motorie.html">Scienze Motorie</a>
+    <a href="religione.html">Religione</a>
+  </div>
+</div>
+
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+<section class="hero-page">
+  <h1>📖 Italiano</h1>
+</section>
+
+<div class="comic-page">
+
+  <header class="comic-header">
+    <h1>FUMETTO – Guerra e Memoria</h1>
+    <p>Ungaretti • Levi • Quasimodo • Shoah • Palestina e Israele</p>
+  </header>
+
+  <div class="comic-grid">
+
+    <div class="comic-panel" onclick="openBubble('b1')">
+      <div class="scene">Vignetta 1</div>
+      <div id="b1" class="bubble">Scrivi qui il tuo testo 1</div>
+    </div>
+
+    <div class="comic-panel" onclick="openBubble('b2')">
+      <div class="scene">Vignetta 2</div>
+      <div id="b2" class="bubble">Scrivi qui il tuo testo 2</div>
+    </div>
+
+    <div class="comic-panel" onclick="openBubble('b3')">
+      <div class="scene">Vignetta 3</div>
+      <div id="b3" class="bubble">Scrivi qui il tuo testo 3</div>
+    </div>
+
+    <div class="comic-panel" onclick="openBubble('b4')">
+      <div class="scene">Vignetta 4</div>
+      <div id="b4" class="bubble">Scrivi qui il tuo testo 4</div>
+    </div>
+
+    <div class="comic-panel wide" onclick="openBubble('b5')">
+      <div class="scene">Vignetta finale</div>
+      <div id="b5" class="bubble">Scrivi qui il tuo finale</div>
+    </div>
+
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
